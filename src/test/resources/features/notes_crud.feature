@@ -4,9 +4,9 @@ Feature: Notes CRUD Operations
   I want to create, read, update, and delete notes
   So that I can manage my personal information
 
-  Background:
-    Given the user is logged in as "omgdongare@gmail.com" with password "123456"
-    And the user is on the Notes dashboard
+ Background:
+  Given the user is logged in as "kotawadpramit@gmail.com" with password "123123"
+  And the user is on the Notes dashboard
 
   @smoke @positive
   Scenario: Create a new note successfully

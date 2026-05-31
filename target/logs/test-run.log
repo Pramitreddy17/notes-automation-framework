@@ -1,215 +1,223 @@
-2026-05-26 13:12:25.904 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
-2026-05-26 13:12:27.023 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
-2026-05-26 13:12:27.025 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
-2026-05-26 13:12:27.025 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
-2026-05-26 13:12:27.653 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - Suite setup: Cleaning up all existing notes for the test user...
-2026-05-26 13:12:28.238 [main] INFO  com.notesapp.api.AuthApi - API Login: omgdongare@gmail.com
-2026-05-26 13:12:37.710 [main] INFO  com.notesapp.api.AuthApi - Token obtained: 28c2d533...0589
-2026-05-26 13:12:37.747 [main] INFO  com.notesapp.api.NotesApi - Cleaning up all notes via API...
-2026-05-26 13:12:37.748 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
-2026-05-26 13:12:38.317 [main] INFO  com.notesapp.api.NotesApi - Found 3 notes to delete.
-2026-05-26 13:12:38.318 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:12:38.319 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a154d5753916b0295cce081
-2026-05-26 13:12:38.783 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:12:38.785 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a154d3f53916b0295cce059
-2026-05-26 13:12:39.197 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:12:39.198 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a154d3a53916b0295cce04a
-2026-05-26 13:12:39.654 [main] INFO  com.notesapp.api.NotesApi - Successfully deleted all 3 notes.
-2026-05-26 13:12:39.654 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - Suite setup: Note cleanup finished successfully.
-2026-05-26 13:12:39.778 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Setting up driver: browser=chrome, headless=false ======
-2026-05-26 13:12:43.033 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
-2026-05-26 13:12:48.622 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
-2026-05-26 13:12:48.762 [main] DEBUG com.notesapp.pages.LoginPage - Typing '' into: By.id: email
-2026-05-26 13:12:49.118 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123456' into: By.id: password
-2026-05-26 13:12:49.432 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
-2026-05-26 13:12:59.719 [main] WARN  com.notesapp.pages.LoginPage - Error alert did not appear within 8s after failed login
-2026-05-26 13:12:59.886 [main] INFO  com.notesapp.utils.AllureUtils - Screenshot attached to Allure: Login Failure — Blank Email
-2026-05-26 13:12:59.910 [main] INFO  com.notesapp.tests.ui.LoginTest - TC-NEG-04 PASSED — Blank email correctly rejected (user stayed on /login)
-2026-05-26 13:12:59.966 [main] INFO  com.notesapp.tests.ui.LoginTest - TEST PASSED: testLoginEmptyEmail
-2026-05-26 13:13:00.583 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Driver quit — thread cleaned up ======
-2026-05-26 13:13:00.594 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Setting up driver: browser=chrome, headless=false ======
-2026-05-26 13:13:01.948 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
-2026-05-26 13:13:05.941 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
-2026-05-26 13:13:05.959 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'omgdongare@gmail.com' into: By.id: email
-2026-05-26 13:13:06.486 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'wrongpass123' into: By.id: password
-2026-05-26 13:13:06.768 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
-2026-05-26 13:13:07.963 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
-2026-05-26 13:13:08.709 [main] INFO  com.notesapp.utils.AllureUtils - Screenshot attached to Allure: Login Failure — Wrong Password
-2026-05-26 13:13:08.727 [main] INFO  com.notesapp.tests.ui.LoginTest - TC-NEG-01 PASSED — Wrong password correctly rejected (user stayed on /login)
-2026-05-26 13:13:08.733 [main] INFO  com.notesapp.tests.ui.LoginTest - TEST PASSED: testLoginWrongPassword
-2026-05-26 13:13:09.187 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Driver quit — thread cleaned up ======
-2026-05-26 13:13:09.193 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Setting up driver: browser=chrome, headless=false ======
-2026-05-26 13:13:10.549 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
-2026-05-26 13:13:16.160 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
-2026-05-26 13:13:16.172 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'omgdongare@gmail.com' into: By.id: email
-2026-05-26 13:13:16.692 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123456' into: By.id: password
-2026-05-26 13:13:16.999 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
-2026-05-26 13:13:18.623 [main] INFO  com.notesapp.tests.ui.LoginTest - TC-UI-01 PASSED — Valid login successful
-2026-05-26 13:13:18.633 [main] INFO  com.notesapp.tests.ui.LoginTest - TEST PASSED: testValidLogin
-2026-05-26 13:13:19.200 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Driver quit — thread cleaned up ======
-2026-05-26 13:13:19.207 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Setting up driver: browser=chrome, headless=false ======
-2026-05-26 13:13:20.680 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
-2026-05-26 13:13:24.030 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
-2026-05-26 13:13:24.031 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'omgdongare@gmail.com' into: By.id: email
-2026-05-26 13:13:24.490 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123456' into: By.id: password
-2026-05-26 13:13:24.908 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
-2026-05-26 13:13:26.273 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Add Note')]
-2026-05-26 13:13:26.511 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Grocery List 1779781406272' into: By.id: title
-2026-05-26 13:13:26.866 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Buy milk, eggs, and bread' into: By.id: description
-2026-05-26 13:13:27.305 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
-2026-05-26 13:14:02.152 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Grocery List 1779781406272' in category 'Home'
-2026-05-26 13:14:02.229 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TC-UI-02 PASSED — Note created: Grocery List 1779781406272
-2026-05-26 13:14:02.236 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TEST PASSED: testCreateNote
-2026-05-26 13:14:02.867 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Driver quit — thread cleaned up ======
-2026-05-26 13:14:02.871 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Setting up driver: browser=chrome, headless=false ======
-2026-05-26 13:14:04.271 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
-2026-05-26 13:14:08.398 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
-2026-05-26 13:14:08.399 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'omgdongare@gmail.com' into: By.id: email
-2026-05-26 13:14:08.992 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123456' into: By.id: password
-2026-05-26 13:14:09.301 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
-2026-05-26 13:14:10.551 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
-2026-05-26 13:14:11.764 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Add Note')]
-2026-05-26 13:14:12.067 [main] DEBUG com.notesapp.pages.NotesPage - Typing '' into: By.id: title
-2026-05-26 13:14:12.272 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'This should not be saved' into: By.id: description
-2026-05-26 13:14:12.560 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
-2026-05-26 13:14:38.785 [main] INFO  com.notesapp.utils.AllureUtils - Screenshot attached to Allure: Create Note Failure — Blank Title
-2026-05-26 13:14:40.022 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TC-NEG-03 PASSED — Blank title note was not saved
-2026-05-26 13:14:40.034 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TEST PASSED: testCreateNoteBlankTitle
-2026-05-26 13:14:40.877 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Driver quit — thread cleaned up ======
-2026-05-26 13:14:40.881 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Setting up driver: browser=chrome, headless=false ======
-2026-05-26 13:14:42.327 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
-2026-05-26 13:14:46.363 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
-2026-05-26 13:14:46.364 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'omgdongare@gmail.com' into: By.id: email
-2026-05-26 13:14:46.792 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123456' into: By.id: password
-2026-05-26 13:14:47.063 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
-2026-05-26 13:14:48.462 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Add Note')]
-2026-05-26 13:14:48.765 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Edit Target 1779781488461' into: By.id: title
-2026-05-26 13:14:49.180 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Will be edited' into: By.id: description
-2026-05-26 13:14:49.705 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
-2026-05-26 13:15:06.322 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Edit Target 1779781488461' in category 'Work'
-2026-05-26 13:15:06.406 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //div[contains(@class,'card')][.//div[contains(@class,'card-header') and contains(normalize-space(.),'Edit Target 1779781488461')]]//*[self::a or self::button][contains(normalize-space(text()),'Edit')]
-2026-05-26 13:15:07.574 [main] WARN  com.notesapp.pages.NotesPage - Standard click intercepted — retrying with JS: By.xpath: //div[contains(@class,'card')][.//div[contains(@class,'card-header') and contains(normalize-space(.),'Edit Target 1779781488461')]]//*[self::a or self::button][contains(normalize-space(text()),'Edit')]
-2026-05-26 13:15:08.170 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Save']
-2026-05-26 13:16:08.105 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
-2026-05-26 13:16:08.106 [main] INFO  com.notesapp.pages.NotesPage - Edited note 'Edit Target 1779781488461' → 'Updated Edit Target 1779781488461'
-2026-05-26 13:16:09.222 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TC-UI-04 PASSED — Note renamed from 'Edit Target 1779781488461' to 'Updated Edit Target 1779781488461'
-2026-05-26 13:16:09.236 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TEST PASSED: testEditNote
-2026-05-26 13:16:10.097 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Driver quit — thread cleaned up ======
-2026-05-26 13:16:10.103 [main] INFO  com.notesapp.tests.ui.CategoryFilterTest - ====== Setting up driver: browser=chrome, headless=true ======
-2026-05-26 13:16:11.347 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
-2026-05-26 13:16:15.421 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
-2026-05-26 13:16:15.423 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'omgdongare@gmail.com' into: By.id: email
-2026-05-26 13:16:15.807 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123456' into: By.id: password
-2026-05-26 13:16:16.178 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
-2026-05-26 13:16:17.358 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
-2026-05-26 13:16:19.017 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Add Note')]
-2026-05-26 13:16:20.196 [main] WARN  com.notesapp.pages.NotesPage - Standard click intercepted — retrying with JS: By.xpath: //button[contains(., 'Add Note')]
-2026-05-26 13:16:20.333 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Home Note 1779781347428' into: By.id: title
-2026-05-26 13:16:20.623 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Home category note' into: By.id: description
-2026-05-26 13:16:21.073 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
-2026-05-26 13:16:34.190 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Home Note 1779781347428' in category 'Home'
-2026-05-26 13:16:36.692 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Add Note')]
-2026-05-26 13:16:36.942 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Work Note 1779781347428' into: By.id: title
-2026-05-26 13:16:37.226 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Work category note' into: By.id: description
-2026-05-26 13:16:37.734 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
-2026-05-26 13:16:51.856 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Work Note 1779781347428' in category 'Work'
-2026-05-26 13:16:54.359 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Add Note')]
-2026-05-26 13:16:54.619 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Personal Note 1779781347428' into: By.id: title
-2026-05-26 13:16:54.890 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Personal category note' into: By.id: description
-2026-05-26 13:16:55.255 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
-2026-05-26 13:17:08.796 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Personal Note 1779781347428' in category 'Personal'
-2026-05-26 13:17:12.811 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Work')]
-2026-05-26 13:17:13.519 [main] INFO  com.notesapp.pages.NotesPage - Applied category filter: Work
-2026-05-26 13:17:13.675 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Home')]
-2026-05-26 13:17:14.496 [main] INFO  com.notesapp.pages.NotesPage - Applied category filter: Home
-2026-05-26 13:17:14.661 [main] INFO  com.notesapp.tests.ui.CategoryFilterTest - TC-UI-05 PASSED — Category filter working correctly
-2026-05-26 13:17:14.668 [main] INFO  com.notesapp.tests.ui.CategoryFilterTest - TEST PASSED: testCategoryFilter
-2026-05-26 13:17:15.167 [main] INFO  com.notesapp.tests.ui.CategoryFilterTest - ====== Driver quit — thread cleaned up ======
-2026-05-26 13:17:15.278 [main] INFO  com.notesapp.api.AuthApi - API Login: omgdongare@gmail.com
-2026-05-26 13:17:16.063 [main] INFO  com.notesapp.api.AuthApi - Token obtained: 28c2d533...0589
-2026-05-26 13:17:16.710 [main] INFO  com.notesapp.api.AuthApi - API Login: omgdongare@gmail.com
-2026-05-26 13:17:17.578 [main] INFO  com.notesapp.api.AuthApi - API Login: nobody@unknown.com
-2026-05-26 13:17:18.720 [main] INFO  com.notesapp.api.AuthApi - API Login: omgdongare@gmail.com
-2026-05-26 13:17:19.418 [main] INFO  com.notesapp.api.AuthApi - API Login: omgdongare@gmail.com
-2026-05-26 13:17:20.206 [main] INFO  com.notesapp.api.AuthApi - Token obtained: 28c2d533...0589
-2026-05-26 13:17:20.208 [main] INFO  com.notesapp.api.NotesApi - Cleaning up all notes via API...
-2026-05-26 13:17:20.208 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
-2026-05-26 13:17:20.716 [main] INFO  com.notesapp.api.NotesApi - Found 5 notes to delete.
-2026-05-26 13:17:20.716 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:17:20.717 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a154ff053916b0295cce401
-2026-05-26 13:17:21.167 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:17:21.167 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a154fdf53916b0295cce3ad
-2026-05-26 13:17:21.703 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:17:21.704 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a154fce53916b0295cce346
-2026-05-26 13:17:22.723 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:17:22.724 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a154f7353916b0295cce282
-2026-05-26 13:17:24.680 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:17:24.682 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a154f2053916b0295cce218
-2026-05-26 13:17:25.178 [main] INFO  com.notesapp.api.NotesApi - Successfully deleted all 5 notes.
-2026-05-26 13:17:25.186 [main] INFO  com.notesapp.api.NotesApi - Creating note: 'API Test Note 1779781645185' in category 'Work'
-2026-05-26 13:17:26.755 [main] INFO  com.notesapp.api.NotesApi - Creating note: 'Delete Target 1779781646754' in category 'Personal'
-2026-05-26 13:17:27.255 [main] INFO  com.notesapp.api.NotesApi - Created note id: 6a15501053916b0295cce4aa
-2026-05-26 13:17:27.255 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:17:27.256 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a15501053916b0295cce4aa
-2026-05-26 13:17:28.462 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:17:28.978 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
-2026-05-26 13:17:29.493 [main] INFO  com.notesapp.api.NotesApi - Creating note: 'Before Update 1779781649492' in category 'Home'
-2026-05-26 13:17:30.155 [main] INFO  com.notesapp.api.NotesApi - Created note id: 6a15501353916b0295cce4b5
-2026-05-26 13:17:30.157 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:17:30.158 [main] INFO  com.notesapp.api.NotesApi - Updating (PUT) note id: 6a15501353916b0295cce4b5
-2026-05-26 13:17:30.820 [main] INFO  com.notesapp.api.NotesApi - Creating note: 'Should fail' in category 'Home'
-2026-05-26 13:17:35.125 [main] INFO  com.notesapp.api.AuthApi - API Login: omgdongare@gmail.com
-2026-05-26 13:17:35.738 [main] INFO  com.notesapp.api.AuthApi - Token obtained: 28c2d533...0589
-2026-05-26 13:17:35.739 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:17:35.739 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 000000000000000000000000
-2026-05-26 13:17:36.698 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - ====== Setting up driver: browser=chrome, headless=false ======
-2026-05-26 13:17:38.174 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
-2026-05-26 13:17:44.598 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
-2026-05-26 13:17:44.599 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'omgdongare@gmail.com' into: By.id: email
-2026-05-26 13:17:45.158 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123456' into: By.id: password
-2026-05-26 13:17:45.404 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
-2026-05-26 13:17:46.606 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
-2026-05-26 13:17:47.744 [main] INFO  com.notesapp.api.AuthApi - API Login: omgdongare@gmail.com
-2026-05-26 13:17:48.559 [main] INFO  com.notesapp.api.AuthApi - Token obtained: 28c2d533...0589
-2026-05-26 13:17:48.572 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
-2026-05-26 13:17:49.345 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - GET /notes response time: 741ms
-2026-05-26 13:17:49.373 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - TEST PASSED: testApiResponseTimeUnder2Seconds
-2026-05-26 13:17:49.866 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - ====== Driver quit — thread cleaned up ======
-2026-05-26 13:17:49.870 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - ====== Setting up driver: browser=chrome, headless=false ======
-2026-05-26 13:17:51.125 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
-2026-05-26 13:17:57.025 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
-2026-05-26 13:17:57.026 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'omgdongare@gmail.com' into: By.id: email
-2026-05-26 13:17:57.443 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123456' into: By.id: password
-2026-05-26 13:17:57.673 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
-2026-05-26 13:17:58.895 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
-2026-05-26 13:18:01.113 [main] INFO  com.notesapp.api.AuthApi - API Login: omgdongare@gmail.com
-2026-05-26 13:18:01.665 [main] INFO  com.notesapp.api.AuthApi - Token obtained: 28c2d533...0589
-2026-05-26 13:18:01.674 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Add Note')]
-2026-05-26 13:18:01.985 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Sprint Planning 1779781681674' into: By.id: title
-2026-05-26 13:18:02.358 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Define Q3 OKRs and deliverables' into: By.id: description
-2026-05-26 13:18:02.922 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
-2026-05-26 13:18:14.300 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Sprint Planning 1779781681674' in category 'Work'
-2026-05-26 13:18:14.376 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
-2026-05-26 13:18:14.945 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - TC-E2E-01 PASSED — All fields matched between UI and API for note: 'Sprint Planning 1779781681674'
-2026-05-26 13:18:14.960 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - TEST PASSED: testUiNoteAppearsInApi
-2026-05-26 13:18:15.685 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - ====== Driver quit — thread cleaned up ======
-2026-05-26 13:18:15.690 [main] INFO  com.notesapp.tests.e2e.DeleteSyncTest - ====== Setting up driver: browser=chrome, headless=false ======
-2026-05-26 13:18:17.106 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
-2026-05-26 13:18:57.040 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
-2026-05-26 13:18:57.041 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'omgdongare@gmail.com' into: By.id: email
-2026-05-26 13:18:57.502 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123456' into: By.id: password
-2026-05-26 13:18:58.020 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
-2026-05-26 13:18:59.388 [main] INFO  com.notesapp.api.AuthApi - API Login: omgdongare@gmail.com
-2026-05-26 13:19:00.103 [main] INFO  com.notesapp.api.AuthApi - Token obtained: 28c2d533...0589
-2026-05-26 13:19:00.141 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Add Note')]
-2026-05-26 13:19:00.529 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Delete Sync Test 1779781740133' into: By.id: title
-2026-05-26 13:19:01.049 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'This will be deleted via API' into: By.id: description
-2026-05-26 13:19:01.796 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
-2026-05-26 13:19:13.472 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Delete Sync Test 1779781740133' in category 'Personal'
-2026-05-26 13:19:13.552 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
-2026-05-26 13:19:14.436 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
-2026-05-26 13:19:14.436 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a15506f53916b0295cce55e
-2026-05-26 13:19:59.659 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
-2026-05-26 13:20:09.724 [main] INFO  com.notesapp.tests.e2e.DeleteSyncTest - TC-E2E-02 PASSED — API deletion reflected in UI for: 'Delete Sync Test 1779781740133'
-2026-05-26 13:20:09.737 [main] INFO  com.notesapp.tests.e2e.DeleteSyncTest - TEST PASSED: testApiDeleteReflectedInUI
-2026-05-26 13:20:10.485 [main] INFO  com.notesapp.tests.e2e.DeleteSyncTest - ====== Driver quit — thread cleaned up ======
+2026-05-31 17:23:41.133 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+2026-05-31 17:23:42.427 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+2026-05-31 17:23:42.430 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+2026-05-31 17:23:42.431 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+2026-05-31 17:23:43.369 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - Suite setup: Cleaning up all existing notes for the test user...
+2026-05-31 17:23:44.271 [main] INFO  com.notesapp.api.AuthApi - API Login: kotawadpramit@gmail.com
+2026-05-31 17:23:58.515 [main] INFO  com.notesapp.api.AuthApi - Token obtained: c96142b6...0f86
+2026-05-31 17:23:58.580 [main] INFO  com.notesapp.api.NotesApi - Cleaning up all notes via API...
+2026-05-31 17:23:58.581 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
+2026-05-31 17:24:02.294 [main] INFO  com.notesapp.api.NotesApi - Found 3 notes to delete.
+2026-05-31 17:24:02.294 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:24:02.295 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a1c12bf51ccbd0297d5b5f4
+2026-05-31 17:24:03.429 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:24:03.430 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a1c128a51ccbd0297d5b51d
+2026-05-31 17:24:05.045 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:24:05.046 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a1c128451ccbd0297d5b50c
+2026-05-31 17:24:07.233 [main] INFO  com.notesapp.api.NotesApi - Successfully deleted all 3 notes.
+2026-05-31 17:24:07.236 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - Suite setup: Note cleanup finished successfully.
+2026-05-31 17:24:07.453 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Setting up driver: browser=chrome, headless=false ======
+2026-05-31 17:24:18.064 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
+2026-05-31 17:24:34.502 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
+2026-05-31 17:24:34.624 [main] DEBUG com.notesapp.pages.LoginPage - Typing '' into: By.id: email
+2026-05-31 17:24:34.979 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123123' into: By.id: password
+2026-05-31 17:24:35.331 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
+2026-05-31 17:24:38.122 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
+2026-05-31 17:24:48.306 [main] WARN  com.notesapp.pages.LoginPage - Error alert did not appear within 8s after failed login
+2026-05-31 17:24:49.410 [main] INFO  com.notesapp.utils.AllureUtils - Screenshot attached to Allure: Login Failure — Blank Email
+2026-05-31 17:24:49.561 [main] INFO  com.notesapp.tests.ui.LoginTest - TC-NEG-04 PASSED — Blank email correctly rejected (user stayed on /login)
+2026-05-31 17:24:49.920 [main] INFO  com.notesapp.tests.ui.LoginTest - TEST PASSED: testLoginEmptyEmail
+2026-05-31 17:24:52.738 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Driver quit — thread cleaned up ======
+2026-05-31 17:24:52.749 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Setting up driver: browser=chrome, headless=false ======
+2026-05-31 17:24:57.084 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
+2026-05-31 17:25:16.096 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
+2026-05-31 17:25:16.104 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'kotawadpramit@gmail.com' into: By.id: email
+2026-05-31 17:25:16.478 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'wrongpass123' into: By.id: password
+2026-05-31 17:25:16.781 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
+2026-05-31 17:25:18.071 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
+2026-05-31 17:25:19.374 [main] INFO  com.notesapp.utils.AllureUtils - Screenshot attached to Allure: Login Failure — Wrong Password
+2026-05-31 17:25:19.395 [main] INFO  com.notesapp.tests.ui.LoginTest - TC-NEG-01 PASSED — Wrong password correctly rejected (user stayed on /login)
+2026-05-31 17:25:19.403 [main] INFO  com.notesapp.tests.ui.LoginTest - TEST PASSED: testLoginWrongPassword
+2026-05-31 17:25:20.184 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Driver quit — thread cleaned up ======
+2026-05-31 17:25:20.190 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Setting up driver: browser=chrome, headless=false ======
+2026-05-31 17:25:23.179 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
+2026-05-31 17:25:43.043 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
+2026-05-31 17:25:43.301 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'kotawadpramit@gmail.com' into: By.id: email
+2026-05-31 17:25:43.638 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123123' into: By.id: password
+2026-05-31 17:25:44.178 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
+2026-05-31 17:25:45.529 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
+2026-05-31 17:25:47.477 [main] INFO  com.notesapp.tests.ui.LoginTest - TC-UI-01 PASSED — Valid login successful
+2026-05-31 17:25:47.483 [main] INFO  com.notesapp.tests.ui.LoginTest - TEST PASSED: testValidLogin
+2026-05-31 17:25:48.956 [main] INFO  com.notesapp.tests.ui.LoginTest - ====== Driver quit — thread cleaned up ======
+2026-05-31 17:25:48.961 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Setting up driver: browser=chrome, headless=false ======
+2026-05-31 17:25:51.139 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
+2026-05-31 17:26:05.377 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
+2026-05-31 17:26:05.378 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'kotawadpramit@gmail.com' into: By.id: email
+2026-05-31 17:26:05.858 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123123' into: By.id: password
+2026-05-31 17:26:06.771 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
+2026-05-31 17:26:12.265 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Grocery List 1780228568798' into: By.id: title
+2026-05-31 17:26:12.637 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Buy milk, eggs, and bread' into: By.id: description
+2026-05-31 17:26:14.050 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:26:15.356 [main] WARN  com.notesapp.pages.NotesPage - Standard click intercepted — retrying with JS: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:26:41.200 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
+2026-05-31 17:26:41.201 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Grocery List 1780228568798' in category 'Home'
+2026-05-31 17:26:42.509 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TC-UI-02 PASSED — Note created: Grocery List 1780228568798
+2026-05-31 17:26:42.514 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TEST PASSED: testCreateNote
+2026-05-31 17:26:44.901 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Driver quit — thread cleaned up ======
+2026-05-31 17:26:44.907 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Setting up driver: browser=chrome, headless=false ======
+2026-05-31 17:26:47.346 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
+2026-05-31 17:27:11.083 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
+2026-05-31 17:27:11.084 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'kotawadpramit@gmail.com' into: By.id: email
+2026-05-31 17:27:11.516 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123123' into: By.id: password
+2026-05-31 17:27:11.824 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
+2026-05-31 17:27:13.115 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
+2026-05-31 17:27:18.482 [main] DEBUG com.notesapp.pages.NotesPage - Typing '' into: By.id: title
+2026-05-31 17:27:18.737 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'This should not be saved' into: By.id: description
+2026-05-31 17:27:19.060 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:27:20.226 [main] WARN  com.notesapp.pages.NotesPage - Standard click intercepted — retrying with JS: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:27:46.631 [main] INFO  com.notesapp.utils.AllureUtils - Screenshot attached to Allure: Create Note Failure — Blank Title
+2026-05-31 17:27:49.152 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TC-NEG-03 PASSED — Blank title note was not saved
+2026-05-31 17:27:49.159 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TEST PASSED: testCreateNoteBlankTitle
+2026-05-31 17:27:50.354 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Driver quit — thread cleaned up ======
+2026-05-31 17:27:50.356 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Setting up driver: browser=chrome, headless=false ======
+2026-05-31 17:27:51.843 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
+2026-05-31 17:28:03.458 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
+2026-05-31 17:28:03.459 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'kotawadpramit@gmail.com' into: By.id: email
+2026-05-31 17:28:03.793 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123123' into: By.id: password
+2026-05-31 17:28:04.119 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
+2026-05-31 17:28:05.375 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
+2026-05-31 17:28:10.448 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Edit Target 1780228687159' into: By.id: title
+2026-05-31 17:28:10.761 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Will be edited' into: By.id: description
+2026-05-31 17:28:11.240 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:28:12.453 [main] WARN  com.notesapp.pages.NotesPage - Standard click intercepted — retrying with JS: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:28:33.175 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
+2026-05-31 17:28:33.176 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Edit Target 1780228687159' in category 'Work'
+2026-05-31 17:28:33.337 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //div[contains(@class,'card')][.//div[contains(@class,'card-header') and contains(normalize-space(.),'Edit Target 1780228687159')]]//*[self::a or self::button][contains(normalize-space(text()),'Edit')]
+2026-05-31 17:28:34.560 [main] WARN  com.notesapp.pages.NotesPage - Standard click intercepted — retrying with JS: By.xpath: //div[contains(@class,'card')][.//div[contains(@class,'card-header') and contains(normalize-space(.),'Edit Target 1780228687159')]]//*[self::a or self::button][contains(normalize-space(text()),'Edit')]
+2026-05-31 17:28:35.174 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Save']
+2026-05-31 17:28:36.406 [main] WARN  com.notesapp.pages.NotesPage - Standard click intercepted — retrying with JS: By.xpath: //button[normalize-space(text())='Save']
+2026-05-31 17:29:11.930 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
+2026-05-31 17:29:11.931 [main] INFO  com.notesapp.pages.NotesPage - Edited note 'Edit Target 1780228687159' → 'Updated Edit Target 1780228687159'
+2026-05-31 17:29:13.449 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TC-UI-04 PASSED — Note renamed from 'Edit Target 1780228687159' to 'Updated Edit Target 1780228687159'
+2026-05-31 17:29:13.456 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - TEST PASSED: testEditNote
+2026-05-31 17:29:14.426 [main] INFO  com.notesapp.tests.ui.NotesCrudTest - ====== Driver quit — thread cleaned up ======
+2026-05-31 17:29:14.431 [main] INFO  com.notesapp.tests.ui.CategoryFilterTest - ====== Setting up driver: browser=chrome, headless=true ======
+2026-05-31 17:29:17.031 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
+2026-05-31 17:29:29.786 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
+2026-05-31 17:29:29.787 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'kotawadpramit@gmail.com' into: By.id: email
+2026-05-31 17:29:30.158 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123123' into: By.id: password
+2026-05-31 17:29:30.436 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
+2026-05-31 17:29:31.585 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
+2026-05-31 17:29:36.698 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Home Note 1780228423021' into: By.id: title
+2026-05-31 17:29:37.022 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Home category note' into: By.id: description
+2026-05-31 17:29:37.337 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:29:55.993 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
+2026-05-31 17:29:55.995 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Home Note 1780228423021' in category 'Home'
+2026-05-31 17:30:01.799 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Work Note 1780228423021' into: By.id: title
+2026-05-31 17:30:02.093 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Work category note' into: By.id: description
+2026-05-31 17:30:02.474 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:30:23.250 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
+2026-05-31 17:30:23.250 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Work Note 1780228423021' in category 'Work'
+2026-05-31 17:30:29.058 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Personal Note 1780228423021' into: By.id: title
+2026-05-31 17:30:29.566 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Personal category note' into: By.id: description
+2026-05-31 17:30:29.970 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:30:45.576 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
+2026-05-31 17:30:45.576 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Personal Note 1780228423021' in category 'Personal'
+2026-05-31 17:30:49.653 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Work')]
+2026-05-31 17:30:50.393 [main] INFO  com.notesapp.pages.NotesPage - Applied category filter: Work
+2026-05-31 17:30:50.495 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[contains(., 'Home')]
+2026-05-31 17:30:51.176 [main] INFO  com.notesapp.pages.NotesPage - Applied category filter: Home
+2026-05-31 17:30:51.269 [main] INFO  com.notesapp.tests.ui.CategoryFilterTest - TC-UI-05 PASSED — Category filter working correctly
+2026-05-31 17:30:51.272 [main] INFO  com.notesapp.tests.ui.CategoryFilterTest - TEST PASSED: testCategoryFilter
+2026-05-31 17:30:52.243 [main] INFO  com.notesapp.tests.ui.CategoryFilterTest - ====== Driver quit — thread cleaned up ======
+2026-05-31 17:30:52.491 [main] INFO  com.notesapp.api.AuthApi - API Login: kotawadpramit@gmail.com
+2026-05-31 17:30:53.794 [main] INFO  com.notesapp.api.AuthApi - Token obtained: c96142b6...0f86
+2026-05-31 17:30:56.150 [main] INFO  com.notesapp.api.AuthApi - API Login: kotawadpramit@gmail.com
+2026-05-31 17:30:57.355 [main] INFO  com.notesapp.api.AuthApi - API Login: nobody@unknown.com
+2026-05-31 17:30:58.080 [main] INFO  com.notesapp.api.AuthApi - API Login: kotawadpramit@gmail.com
+2026-05-31 17:30:58.842 [main] INFO  com.notesapp.api.AuthApi - API Login: kotawadpramit@gmail.com
+2026-05-31 17:30:59.532 [main] INFO  com.notesapp.api.AuthApi - Token obtained: c96142b6...0f86
+2026-05-31 17:30:59.533 [main] INFO  com.notesapp.api.NotesApi - Cleaning up all notes via API...
+2026-05-31 17:30:59.534 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
+2026-05-31 17:31:00.074 [main] INFO  com.notesapp.api.NotesApi - Found 5 notes to delete.
+2026-05-31 17:31:00.075 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:31:00.075 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a1c231651ccbd0297d5bed0
+2026-05-31 17:31:00.696 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:31:00.697 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a1c22fa51ccbd0297d5beca
+2026-05-31 17:31:01.317 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:31:01.319 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a1c22e151ccbd0297d5bec4
+2026-05-31 17:31:01.939 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:31:01.940 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a1c228c51ccbd0297d5beb3
+2026-05-31 17:31:03.474 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:31:03.475 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a1c221751ccbd0297d5bea5
+2026-05-31 17:31:03.977 [main] INFO  com.notesapp.api.NotesApi - Successfully deleted all 5 notes.
+2026-05-31 17:31:04.004 [main] INFO  com.notesapp.api.NotesApi - Creating note: 'API Test Note 1780228864001' in category 'Work'
+2026-05-31 17:31:08.584 [main] INFO  com.notesapp.api.NotesApi - Creating note: 'Delete Target 1780228868583' in category 'Personal'
+2026-05-31 17:31:09.136 [main] INFO  com.notesapp.api.NotesApi - Created note id: 6a1c233c51ccbd0297d5bef5
+2026-05-31 17:31:09.137 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:31:09.138 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a1c233c51ccbd0297d5bef5
+2026-05-31 17:31:09.713 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:31:10.323 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
+2026-05-31 17:31:10.982 [main] INFO  com.notesapp.api.NotesApi - Creating note: 'Before Update 1780228870982' in category 'Home'
+2026-05-31 17:31:11.617 [main] INFO  com.notesapp.api.NotesApi - Created note id: 6a1c233f51ccbd0297d5bf00
+2026-05-31 17:31:11.619 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:31:11.619 [main] INFO  com.notesapp.api.NotesApi - Updating (PUT) note id: 6a1c233f51ccbd0297d5bf00
+2026-05-31 17:31:12.249 [main] INFO  com.notesapp.api.NotesApi - Creating note: 'Should fail' in category 'Home'
+2026-05-31 17:31:13.084 [main] INFO  com.notesapp.api.AuthApi - API Login: kotawadpramit@gmail.com
+2026-05-31 17:31:13.910 [main] INFO  com.notesapp.api.AuthApi - Token obtained: c96142b6...0f86
+2026-05-31 17:31:13.911 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:31:13.911 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 000000000000000000000000
+2026-05-31 17:31:15.161 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - ====== Setting up driver: browser=chrome, headless=false ======
+2026-05-31 17:31:16.593 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
+2026-05-31 17:31:22.731 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
+2026-05-31 17:31:22.733 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'kotawadpramit@gmail.com' into: By.id: email
+2026-05-31 17:31:24.131 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123123' into: By.id: password
+2026-05-31 17:31:24.467 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
+2026-05-31 17:31:25.745 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
+2026-05-31 17:31:27.387 [main] INFO  com.notesapp.api.AuthApi - API Login: kotawadpramit@gmail.com
+2026-05-31 17:31:28.240 [main] INFO  com.notesapp.api.AuthApi - Token obtained: c96142b6...0f86
+2026-05-31 17:31:28.246 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
+2026-05-31 17:31:28.803 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - GET /notes response time: 529ms
+2026-05-31 17:31:28.809 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - TEST PASSED: testApiResponseTimeUnder2Seconds
+2026-05-31 17:31:29.437 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - ====== Driver quit — thread cleaned up ======
+2026-05-31 17:31:29.441 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - ====== Setting up driver: browser=chrome, headless=false ======
+2026-05-31 17:31:30.777 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
+2026-05-31 17:31:36.217 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
+2026-05-31 17:31:36.218 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'kotawadpramit@gmail.com' into: By.id: email
+2026-05-31 17:31:37.295 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123123' into: By.id: password
+2026-05-31 17:31:37.779 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
+2026-05-31 17:31:38.982 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
+2026-05-31 17:31:40.134 [main] INFO  com.notesapp.api.AuthApi - API Login: kotawadpramit@gmail.com
+2026-05-31 17:31:41.247 [main] INFO  com.notesapp.api.AuthApi - Token obtained: c96142b6...0f86
+2026-05-31 17:31:44.544 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Sprint Planning 1780228901258' into: By.id: title
+2026-05-31 17:31:44.963 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Define Q3 OKRs and deliverables' into: By.id: description
+2026-05-31 17:31:46.125 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:31:47.302 [main] WARN  com.notesapp.pages.NotesPage - Standard click intercepted — retrying with JS: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:32:09.629 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
+2026-05-31 17:32:09.630 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Sprint Planning 1780228901258' in category 'Work'
+2026-05-31 17:32:09.778 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
+2026-05-31 17:32:12.086 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - TC-E2E-01 PASSED — All fields matched between UI and API for note: 'Sprint Planning 1780228901258'
+2026-05-31 17:32:12.093 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - TEST PASSED: testUiNoteAppearsInApi
+2026-05-31 17:32:19.398 [main] INFO  com.notesapp.tests.e2e.UiApiSyncTest - ====== Driver quit — thread cleaned up ======
+2026-05-31 17:32:19.404 [main] INFO  com.notesapp.tests.e2e.DeleteSyncTest - ====== Setting up driver: browser=chrome, headless=false ======
+2026-05-31 17:32:21.481 [main] INFO  com.notesapp.pages.LoginPage - Navigating to: https://practice.expandtesting.com/notes/app/login
+2026-05-31 17:32:32.179 [main] INFO  com.notesapp.pages.LoginPage - Opened login page
+2026-05-31 17:32:32.180 [main] DEBUG com.notesapp.pages.LoginPage - Typing 'kotawadpramit@gmail.com' into: By.id: email
+2026-05-31 17:32:32.753 [main] DEBUG com.notesapp.pages.LoginPage - Typing '123123' into: By.id: password
+2026-05-31 17:32:33.031 [main] DEBUG com.notesapp.pages.LoginPage - Clicking: By.cssSelector: button.btn-primary
+2026-05-31 17:32:34.278 [main] WARN  com.notesapp.pages.LoginPage - Standard click intercepted — retrying with JS: By.cssSelector: button.btn-primary
+2026-05-31 17:32:35.400 [main] INFO  com.notesapp.api.AuthApi - API Login: kotawadpramit@gmail.com
+2026-05-31 17:32:37.533 [main] INFO  com.notesapp.api.AuthApi - Token obtained: c96142b6...0f86
+2026-05-31 17:32:40.719 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'Delete Sync Test 1780228957555' into: By.id: title
+2026-05-31 17:32:41.077 [main] DEBUG com.notesapp.pages.NotesPage - Typing 'This will be deleted via API' into: By.id: description
+2026-05-31 17:32:41.550 [main] DEBUG com.notesapp.pages.NotesPage - Clicking: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:32:42.779 [main] WARN  com.notesapp.pages.NotesPage - Standard click intercepted — retrying with JS: By.xpath: //button[normalize-space(text())='Create']
+2026-05-31 17:33:01.447 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
+2026-05-31 17:33:01.447 [main] INFO  com.notesapp.pages.NotesPage - Created note: 'Delete Sync Test 1780228957555' in category 'Personal'
+2026-05-31 17:33:01.568 [main] INFO  com.notesapp.api.NotesApi - Fetching all notes via API
+2026-05-31 17:33:04.216 [main] ERROR io.qameta.allure.util.NamingUtils - Could not find parameter id
+2026-05-31 17:33:04.225 [main] INFO  com.notesapp.api.NotesApi - Deleting note id: 6a1c239a51ccbd0297d5bf28
+2026-05-31 17:33:10.753 [main] INFO  com.notesapp.pages.NotesPage - Dashboard ready — 'Add Note' button visible
+2026-05-31 17:33:21.446 [main] INFO  com.notesapp.tests.e2e.DeleteSyncTest - TC-E2E-02 PASSED — API deletion reflected in UI for: 'Delete Sync Test 1780228957555'
+2026-05-31 17:33:21.462 [main] INFO  com.notesapp.tests.e2e.DeleteSyncTest - TEST PASSED: testApiDeleteReflectedInUI
+2026-05-31 17:33:22.519 [main] INFO  com.notesapp.tests.e2e.DeleteSyncTest - ====== Driver quit — thread cleaned up ======

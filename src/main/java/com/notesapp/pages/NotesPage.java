@@ -1,12 +1,14 @@
 package com.notesapp.pages;
 
-import com.notesapp.base.BasePage;
-import io.qameta.allure.Step;
+import java.util.List;
+import java.util.stream.Collectors;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
 
-import java.util.List;
-import java.util.stream.Collectors;
+import com.notesapp.base.BasePage;
+
+import io.qameta.allure.Step;
 
 /**
  * NotesPage — the main dashboard after login.
@@ -127,12 +129,12 @@ public class NotesPage extends BasePage {
     // ===== Actions =====
 
     @Step("Click Add Note button")
-    public NotesPage clickAddNote() {
-        click(addNoteButton);
-        // Wait for modal to open
-        find(noteTitleInput);
-        return this;
-    }
+public NotesPage clickAddNote() {
+    jsClick(addNoteButton);
+    sleepMs(3000);
+    find(noteTitleInput);
+    return this;
+}
 
     @Step("Enter note title: {title}")
     public NotesPage enterTitle(String title) {
@@ -174,14 +176,19 @@ public class NotesPage extends BasePage {
 
     @Step("Create note: title={title}, category={category}")
     public NotesPage createNote(String title, String description, String category) {
-        clickAddNote();
-        enterTitle(title);
-        enterDescription(description);
-        selectCategory(category);
-        saveNote();
-        log.info("Created note: '{}' in category '{}'", title, category);
-        return this;
-    }
+    clickAddNote();
+    enterTitle(title);
+    enterDescription(description);
+    selectCategory(category);
+    saveNote();
+
+    sleepMs(3000);
+    waitForAddNoteButtonVisible();
+
+    log.info("Created note: '{}' in category '{}'", title, category);
+    return this;
+}
+    
 
     @Step("Edit note title from {currentTitle} to {newTitle}")
     public NotesPage editNoteTitle(String currentTitle, String newTitle) {
